@@ -1,3 +1,10 @@
+## 📌 Project
+- [사용자 요구사항 정의서]()
+- [API 명세서](https://docs.google.com/spreadsheets/d/12BtU2A7Py4ZDJY3OWv9c90LWmH0753KiPjLyzfCuZC0/edit#gid=937852559)
+- [화면정의서](https://docs.google.com/spreadsheets/d/12BtU2A7Py4ZDJY3OWv9c90LWmH0753KiPjLyzfCuZC0/edit#gid=737185700)
+
+
+
 ## 🤝 Rules
 - [팀규칙](https://github.com/codestates-seb/seb40_main_036/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [PR]()  
