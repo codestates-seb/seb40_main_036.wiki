@@ -13,7 +13,7 @@
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
 | ----- |:--------:| -------- | -------- |:--------:| -------- |
 | 1주차 |  | day1 | day2 | [day3](https://github.com/codestates-seb/seb40_main_036/wiki/11%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [day4](https://github.com/codestates-seb/seb40_main_036/wiki/11%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) |
-| 2주차 | [day5](https://github.com/codestates-seb/seb40_main_036/wiki/11%EC%9B%94-13%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [day6](https://github.com/codestates-seb/seb40_main_036/wiki/11%EC%9B%94-15%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [day7]() | [day8]() | [day9]() |
+| 2주차 | [day5](https://github.com/codestates-seb/seb40_main_036/wiki/11%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [day6](https://github.com/codestates-seb/seb40_main_036/wiki/11%EC%9B%94-15%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [day7]() | [day8]() | [day9]() |
 | 3주차 | [day10]() | [day11]() | [day12]() | [day13]() | [day14]() |
 | 4주차 | [day15]() | [day16]() | [day17]() | [day18]() | [day19]() |
 | 5주차 |  [day20]() | [day21]() | [Demo-Day]() |
