@@ -1,4 +1,4 @@
-## 📌 Docs
+## :memo: Documents
 - [사용자 요구사항 정의서](https://docs.google.com/spreadsheets/d/12BtU2A7Py4ZDJY3OWv9c90LWmH0753KiPjLyzfCuZC0/edit#gid=0)
 - [API 명세서](https://docs.google.com/spreadsheets/d/12BtU2A7Py4ZDJY3OWv9c90LWmH0753KiPjLyzfCuZC0/edit#gid=937852559)
 - [화면정의서](https://docs.google.com/spreadsheets/d/12BtU2A7Py4ZDJY3OWv9c90LWmH0753KiPjLyzfCuZC0/edit#gid=737185700)
