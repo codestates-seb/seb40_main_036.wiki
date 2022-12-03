@@ -9,6 +9,10 @@
 | <img src="https://avatars.githubusercontent.com/u/107448607?v=4" alt="img" height="150px" width="150px" /> | <img src="https://avatars.githubusercontent.com/u/107971877?v=4" alt="img" height="150px" width="150px" /> | <img src="https://avatars.githubusercontent.com/u/83641398?v=4" alt="img" height="150px" width="150px" />
 | [SeongYum](https://github.com/SeongYum) | [sunghee-park](https://github.com/sunghee-park) | [GopOwl](https://github.com/GopOwl) |
 
+### 기술 스택 
+<img width="705"  src="https://user-images.githubusercontent.com/83641398/205431505-916a2869-4210-4ae2-8174-ad9565a816b2.png">
+
+
 ### 데일리 스크럼
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
 | ----- |:--------:| -------- | -------- |:--------:| -------- |
